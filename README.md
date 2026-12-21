@@ -49,6 +49,7 @@ Feature meanings and targets: [DATA.md](DATA.md).
 1. **Explainable AI:** global permutation importance and per-student input-replacement explanation.
 2. **Automatic model selection:** best model per task chosen by cross-validation and saved in `models/meta.json`.
 3. **Dynamic decision threshold:** slider with live precision, recall and confusion matrix.
+3. **Dynamic decision threshold:** slider with live precision, recall and confusion matrix.
 
 ## Limitations
 One UK distance-learning university (2013-2014). Sensitive attributes are inputs and fairness was not audited.
