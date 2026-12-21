@@ -53,3 +53,5 @@ Feature meanings and targets: [DATA.md](DATA.md).
 ## Limitations
 One UK distance-learning university (2013-2014). Sensitive attributes are inputs and fairness was not audited.
 Predictions are associations to support an advisor, not decisions.
+
+The project includes an interactive Streamlit application for student performance prediction, launched through app.py.
