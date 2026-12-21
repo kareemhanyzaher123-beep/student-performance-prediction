@@ -1,0 +1,2 @@
+mean_fit_time,param_model__learning_rate,param_model__n_estimators,mean_test_f1,mean_test_roc_auc
+19.20049786567688,1.0,200,0.6872079079338441,0.8290145727949507

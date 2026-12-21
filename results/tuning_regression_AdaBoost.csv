@@ -1,0 +1,2 @@
+mean_fit_time,param_model__learning_rate,param_model__n_estimators,mean_test_rmse,mean_test_r2
+3.233266592025757,0.05,50,-12.579562218704723,0.3671971172975555

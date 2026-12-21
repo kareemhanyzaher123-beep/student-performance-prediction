@@ -1,0 +1,28 @@
+{
+  "tasks": {
+    "classification": {
+      "best": "Logistic Regression",
+      "models": [
+        "Logistic Regression",
+        "Decision Tree",
+        "AdaBoost"
+      ]
+    },
+    "regression": {
+      "best": "Decision Tree",
+      "models": [
+        "Linear Regression",
+        "Decision Tree",
+        "AdaBoost"
+      ]
+    }
+  },
+  "threshold": 0.42,
+  "split": {
+    "development_rows": 21064,
+    "test_rows": 5289,
+    "regression_development_rows": 17358,
+    "regression_test_rows": 4352,
+    "seed": 42
+  }
+}
